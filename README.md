@@ -68,3 +68,19 @@ MVP means Minimum Viable Product. It is the basic version of a product with esse
 6. Upload and View Study Materials
 7. Assignment Submission
    
+
+
+## 5. Roadmap with Milestones
+
+| Timeline | Milestone |
+|---|---|
+| Week 1 | Requirement Analysis and Planning |
+| Week 2 | Registration and Login |
+| Week 3 | Course Management |
+| Week 4 | Study Materials and Assignments |
+| Week 5 | Testing and Bug Fixing |
+| Week 6 | Final Release and Launch |
+
+## Conclusion
+
+The Online Learning Management System provides an online platform for students and instructors. Students can access courses, study materials and submit assignments. Instructors can manage courses and check assignments. Agile methodology helps to develop the system step by step.
