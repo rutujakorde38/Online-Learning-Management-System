@@ -13,3 +13,25 @@
 7. As an instructor, I want to upload study materials.
 8. As an instructor, I want to check assignments and give marks.
 
+
+
+## 2. MoSCoW Prioritization
+
+MoSCoW is a prioritization technique used to decide which features are most important.
+
+### Must Have
+- Student Registration and Login
+- Instructor Registration and Login
+- Course Management
+
+### Should Have
+- Course Enrollment
+- Upload and View Study Materials
+
+### Could Have
+- Assignment Submission
+- Marks and Feedback
+
+### Won't Have
+- Live Chat
+- Video Conferencing
