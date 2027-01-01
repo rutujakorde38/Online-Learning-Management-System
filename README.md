@@ -54,3 +54,17 @@ A Sprint is a short development period in Agile methodology.
 - Assignment Submission
 - Assignment Checking
 - Testing and Bug Fixing
+
+
+## 4. MVP Features
+
+MVP means Minimum Viable Product. It is the basic version of a product with essential features.
+
+1. Student and Instructor Registration
+2. Login and Logout
+3. Student and Instructor Dashboard
+4. Course Creation and Management
+5. Course Enrollment
+6. Upload and View Study Materials
+7. Assignment Submission
+   
