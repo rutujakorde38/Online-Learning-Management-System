@@ -35,3 +35,22 @@ MoSCoW is a prioritization technique used to decide which features are most impo
 ### Won't Have
 - Live Chat
 - Video Conferencing
+
+
+## 3. Sprint Planning
+
+A Sprint is a short development period in Agile methodology.
+
+### Sprint 1 (Week 1–2)
+- User Registration and Login
+- Student and Instructor Dashboard
+- Create and Manage Courses
+- View Available Courses
+- Basic Database Setup
+
+### Sprint 2 (Week 3–4)
+- Course Enrollment
+- Upload Study Materials
+- Assignment Submission
+- Assignment Checking
+- Testing and Bug Fixing
